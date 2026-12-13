@@ -5,7 +5,7 @@ klibs-gradleplugin = "2.9.1" # https://github.com/makeevrserg/gradle-plugin
 kotlin-compose = "1.12.2" # https://github.com/JetBrains/compose-multiplatform
 kotlin-coroutines-core = "1.11.0" # https://github.com/Kotlin/kotlinx.coroutines
 kotlin-serialization = "1.13.0" # https://github.com/kotlin/kotlinx.serialization
-kotlin-version = "2.4.21" # https://github.com/jetbrains/kotlin
+kotlin-version = "2.5.0" # https://github.com/jetbrains/kotlin
 ktor = "3.6.2" # https://github.com/ktorio/ktor
 test-turbine = "1.2.1" # https://github.com/cashapp/turbine
 
