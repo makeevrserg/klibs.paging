@@ -1,4 +1,4 @@
-[![version](https://img.shields.io/maven-central/v/ru.astrainteractive.klibs/paging?style=flat-square)](https://github.com/makeevrserg/klibs.paging)
+[![version](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Freposilite.astrainteractive.ru%2Freleases%2Fru%2Fastrainteractive%2Fklibs%2Fpaging%2Fmaven-metadata.xml&style=flat-square&label=reposilite)](https://github.com/makeevrserg/klibs.paging)
 
 ### 📦 What is it?
 
@@ -39,6 +39,10 @@ in a Kotlin Multiplatform project.
 Gradle
 
 ```kotlin
+repositories {
+    maven("https://reposilite.astrainteractive.ru/releases")
+}
+
 implementation("ru.astrainteractive.klibs:paging:<version>")
 implementation(libs.klibs.paging)
 ```
