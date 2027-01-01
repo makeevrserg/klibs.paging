@@ -3,11 +3,11 @@ compose-imageloader = "1.10.0" # https://github.com/qdsfdhvh/compose-imageloader
 gradle-android = "9.5.3" # https://developer.android.com/build/releases/about-agp
 klibs-gradleplugin = "2.15.1" # https://github.com/makeevrserg/gradle-plugin
 klibs-rules = "0.43.1" # https://github.com/Astra-Interactive/rules-architecture
-kotlin-compose = "1.12.2" # https://github.com/JetBrains/compose-multiplatform
+kotlin-compose = "1.13.0" # https://github.com/JetBrains/compose-multiplatform
 kotlin-coroutines-core = "1.11.0" # https://github.com/Kotlin/kotlinx.coroutines
 kotlin-serialization = "1.13.0" # https://github.com/kotlin/kotlinx.serialization
 kotlin-version = "2.5.0" # https://github.com/jetbrains/kotlin
-ktor = "3.6.2" # https://github.com/ktorio/ktor
+ktor = "3.6.3" # https://github.com/ktorio/ktor
 test-turbine = "1.2.1" # https://github.com/cashapp/turbine
 
 [libraries]
